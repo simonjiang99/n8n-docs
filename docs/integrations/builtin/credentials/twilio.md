@@ -1,30 +1,40 @@
 ---
-#https://www.notion.so/n8n/Frontmatter-432c2b8dff1f43d4b1c8d20075510fe4
 title: Twilio credentials
-description: Documentation for Twilio credentials. Use these credentials to authenticate Twilio in n8n, a workflow automation platform.
-contentType: [integration, reference]
+description: >-
+  Documentation for Twilio credentials. Use these credentials to authenticate
+  Twilio in n8n, a workflow automation platform.
+contentType:
+  - integration
+  - reference
 priority: medium
+nodeTitle: Twilio credentials
+originalFilePath: integrations/builtin/credentials/twilio.md
+originalUrl: 'https://docs.n8n.io/integrations/builtin/credentials/twilio'
+url: 'https://docs.n8n.io/integrations/builtin/credentials/twilio'
+layout:
+  description:
+    visible: false
 ---
 
-# Twilio credentials
+# Twilio credentials <a href="#twilio-credentials" id="twilio-credentials"></a>
 
 You can use these credentials to authenticate the following nodes:
 
-- [Twilio](/integrations/builtin/app-nodes/n8n-nodes-base.twilio.md)
-- [Twilio trigger](/integrations/builtin/trigger-nodes/n8n-nodes-base.twiliotrigger.md)
+- [Twilio](../app-nodes/n8n-nodes-base.twilio.md)
+- [Twilio trigger](../trigger-nodes/n8n-nodes-base.twiliotrigger.md)
 
-## Supported authentication methods
+## Supported authentication methods <a href="#supported-authentication-methods" id="supported-authentication-methods"></a>
 
 - **Auth token**: Twilio recommends this method for local testing only.
 - **API key**: Twilio recommends this method for production.
 
-## Related resources
+## Related resources <a href="#related-resources" id="related-resources"></a>
 
-Refer to [Twilio's API documentation](https://www.twilio.com/docs){:target=_blank .external-link} for more information about the service.
+Refer to [Twilio's API documentation](https://www.twilio.com/docs) for more information about the service.
 
-## Using Auth Token
+## Using Auth Token <a href="#using-auth-token" id="using-auth-token"></a>
 
-To configure this credential, you'll need a [Twilio](https://twilio.com/){:target=_blank .external-link} account and:
+To configure this credential, you'll need a [Twilio](https://twilio.com/) account and:
 
 - Your Twilio **Account SID**
 - Your Twilio **Auth Token**
@@ -36,11 +46,11 @@ To set up the credential:
 3. Copy your **Account SID** and enter this in your n8n credential. This acts as a username.
 4. Cop your **Auth Token** and enter this in your n8n credential. This acts as a password.
 
-Refer to [Auth Tokens and How to Change Them](https://help.twilio.com/articles/223136027-Auth-Tokens-and-How-to-Change-Them){:target=_blank .external-link} for more information.
+Refer to [Auth Tokens and How to Change Them](https://help.twilio.com/articles/223136027-Auth-Tokens-and-How-to-Change-Them) for more information.
 
-## Using API key
+## Using API key <a href="#using-api-key" id="using-api-key"></a>
 
-To configure this credential, you'll need a [Twilio](https://twilio.com/){:target=_blank .external-link} account and:
+To configure this credential, you'll need a [Twilio](https://twilio.com/) account and:
 
 - Your Twilio **Account SID**
 - An **API Key SID**: Generated when you create an API key.
@@ -59,9 +69,9 @@ To set up the credential:
 5. On the **Copy secret key** page, copy the **SID** displayed with the key and enter it in your n8n credential **API Key SID**.
 6. On the **Copy secret key** page, copy the **Secret** displayed with the key and enter it in your n8n credential **API Key Secret**.
 
-Refer to [Create an API key](https://www.twilio.com/docs/iam/api-keys#create-an-api-key){:target=_blank .external-link} for more detailed instructions.
+Refer to [Create an API key](https://www.twilio.com/docs/iam/api-keys#create-an-api-key) for more detailed instructions.
 
-### Selecting an API key type
+### Selecting an API key type <a href="#selecting-an-api-key-type" id="selecting-an-api-key-type"></a>
 
 When you create a Twilio API key, you must select a key type. The n8n credential works with **Main** and **Standard** key types.
 
@@ -71,4 +81,4 @@ Here are more details on the different API key types:
 * **Standard**: This key type gives you access to all the functionality in Twilio's APIs except the API key resources and Account resources.
 * **Restricted**: This key type is in beta. n8n hasn't tested the credential against this key type; if you try it, let us know if you run into any issues.
 
-Refer to [Types of API keys](https://www.twilio.com/docs/iam/api-keys#types-of-api-keys){:target=_blank .external-link} for more information on the key types.
+Refer to [Types of API keys](https://www.twilio.com/docs/iam/api-keys#types-of-api-keys) for more information on the key types.

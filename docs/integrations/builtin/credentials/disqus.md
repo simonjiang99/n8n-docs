@@ -1,30 +1,40 @@
 ---
-#https://www.notion.so/n8n/Frontmatter-432c2b8dff1f43d4b1c8d20075510fe4
 title: Disqus credentials
-description: Documentation for Disqus credentials. Use these credentials to authenticate Disqus in n8n, a workflow automation platform.
-contentType: [integration, reference]
+description: >-
+  Documentation for Disqus credentials. Use these credentials to authenticate
+  Disqus in n8n, a workflow automation platform.
+contentType:
+  - integration
+  - reference
+nodeTitle: Disqus credentials
+originalFilePath: integrations/builtin/credentials/disqus.md
+originalUrl: 'https://docs.n8n.io/integrations/builtin/credentials/disqus'
+url: 'https://docs.n8n.io/integrations/builtin/credentials/disqus'
+layout:
+  description:
+    visible: false
 ---
 
-# Disqus credentials
+# Disqus credentials <a href="#disqus-credentials" id="disqus-credentials"></a>
 
 You can use these credentials to authenticate the following nodes:
 
-- [Disqus](/integrations/builtin/app-nodes/n8n-nodes-base.disqus.md)
+- [Disqus](../app-nodes/n8n-nodes-base.disqus.md)
 
-## Prerequisites
+## Prerequisites <a href="#prerequisites" id="prerequisites"></a>
 
-- Create a [Disqus](https://www.disqus.com/){:target=_blank .external-link} account.
-- Register an [API application](https://help.disqus.com/en/articles/1717083-how-to-create-an-api-application){:target=_blank .external-link}.
+- Create a [Disqus](https://www.disqus.com/) account.
+- Register an [API application](https://help.disqus.com/en/articles/1717083-how-to-create-an-api-application).
 
-## Supported authentication methods
+## Supported authentication methods <a href="#supported-authentication-methods" id="supported-authentication-methods"></a>
 
 - API access token
 
-## Related resources
+## Related resources <a href="#related-resources" id="related-resources"></a>
 
-Refer to [Disqus's API documentation](https://disqus.com/api/docs/){:target=_blank .external-link} for more information about the service.
+Refer to [Disqus's API documentation](https://disqus.com/api/docs/) for more information about the service.
 
-## Using API access token
+## Using API access token <a href="#using-api-access-token" id="using-api-access-token"></a>
 
 To configure this credential, you'll need:
 

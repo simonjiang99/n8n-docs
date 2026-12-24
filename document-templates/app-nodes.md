@@ -17,7 +17,6 @@ Set the meta title and meta description in the frontmatter
 -->
 
 ---
-#https://www.notion.so/n8n/Frontmatter-432c2b8dff1f43d4b1c8d20075510fe4
 title: _Name_ node documentation
 description: Learn how to use the _Name_ node in n8n. Follow technical documentation to integrate _Name_ node into your workflows.
 contentType: [integration, reference]
@@ -37,7 +36,7 @@ Use the _Name_ node to automate work in _Name_ and integrate _Name_ with other a
 On this page, you'll find a list of operations the _Name_ node supports, and links to more resources.
 
 ///  note  | Credentials
-You can find authentication information for this node [here](/integrations/builtin/credentials/_Name_.md).
+Refer to the [_Name_ credentials documentation](/integrations/builtin/credentials/_Name_.md) for authentication information for this node.
 ///
 
 
@@ -54,7 +53,7 @@ You can find authentication information for this node [here](/integrations/built
 ## Related resources
 
 <!-- provide a link to the trigger node docs, if there is a trigger node for this service -->
-n8n provides a trigger node for _Name_. You can find the trigger node docs [here](/integrations/builtin/trigger-nodes/n8n-nodes-base._Name_trigger.md).
+n8n provides a trigger node for _Name_. Refer to the [_Name_ Trigger node documentation](/integrations/builtin/trigger-nodes/n8n-nodes-base._Name_trigger.md) for more information.
 
 
 <!-- add a link to the service's documentation. This should usually go direct to the API docs -->

@@ -1,30 +1,40 @@
 ---
-#https://www.notion.so/n8n/Frontmatter-432c2b8dff1f43d4b1c8d20075510fe4
 title: PostHog credentials
-description: Documentation for PostHog credentials. Use these credentials to authenticate PostHog in n8n, a workflow automation platform.
-contentType: [integration, reference]
+description: >-
+  Documentation for PostHog credentials. Use these credentials to authenticate
+  PostHog in n8n, a workflow automation platform.
+contentType:
+  - integration
+  - reference
+nodeTitle: PostHog credentials
+originalFilePath: integrations/builtin/credentials/posthog.md
+originalUrl: 'https://docs.n8n.io/integrations/builtin/credentials/posthog'
+url: 'https://docs.n8n.io/integrations/builtin/credentials/posthog'
+layout:
+  description:
+    visible: false
 ---
 
-# PostHog credentials
+# PostHog credentials <a href="#posthog-credentials" id="posthog-credentials"></a>
 
 You can use these credentials to authenticate the following nodes:
 
-- [PostHog](/integrations/builtin/app-nodes/n8n-nodes-base.posthog.md)
+- [PostHog](../app-nodes/n8n-nodes-base.posthog.md)
 
-## Prerequisites
+## Prerequisites <a href="#prerequisites" id="prerequisites"></a>
 
-Create a [PostHog](https://posthog.com/){:target=_blank .external-link} account or host PostHog on your server.
+Create a [PostHog](https://posthog.com/) account or host PostHog on your server.
 
-## Supported authentication methods
+## Supported authentication methods <a href="#supported-authentication-methods" id="supported-authentication-methods"></a>
 
 - API key
 
-## Related resources
+## Related resources <a href="#related-resources" id="related-resources"></a>
 
-Refer to [PostHog's API documentation](https://posthog.com/docs/api){:target=_blank .external-link} for more information about the service.
+Refer to [PostHog's API documentation](https://posthog.com/docs/api) for more information about the service.
 
 
-## Using API key
+## Using API key <a href="#using-api-key" id="using-api-key"></a>
 
 To configure this credential, you'll need:
 
@@ -35,4 +45,4 @@ To configure this credential, you'll need:
     - Confirm yours by checking your PostHog instance URL.
 - An **API Key**: The API key you use depends on whether you're accessing public or private endpoints:
     - For public POST-only endpoints, use a [Project API key](https://app.posthog.com/project/settings) from your project's **General** Settings.
-    - For private endpoints, use a [Personal API key](https://app.posthog.com/settings/user-api-keys) from your User account's **Personal API Keys** Settings. Refer to [How to obtain a personal API key](https://posthog.com/docs/api#private-endpoint-authentication){:target=_blank .external-link} for more information.
+    - For private endpoints, use a [Personal API key](https://app.posthog.com/settings/user-api-keys) from your User account's **Personal API Keys** Settings. Refer to [How to obtain a personal API key](https://posthog.com/docs/api#private-endpoint-authentication) for more information.

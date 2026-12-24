@@ -1,32 +1,42 @@
 ---
-#https://www.notion.so/n8n/Frontmatter-432c2b8dff1f43d4b1c8d20075510fe4
 title: Clockify credentials
-description: Documentation for Clockify credentials. Use these credentials to authenticate Clockify in n8n, a workflow automation platform.
-contentType: [integration, reference]
+description: >-
+  Documentation for Clockify credentials. Use these credentials to authenticate
+  Clockify in n8n, a workflow automation platform.
+contentType:
+  - integration
+  - reference
+nodeTitle: Clockify credentials
+originalFilePath: integrations/builtin/credentials/clockify.md
+originalUrl: 'https://docs.n8n.io/integrations/builtin/credentials/clockify'
+url: 'https://docs.n8n.io/integrations/builtin/credentials/clockify'
+layout:
+  description:
+    visible: false
 ---
 
-# Clockify credentials
+# Clockify credentials <a href="#clockify-credentials" id="clockify-credentials"></a>
 
 You can use these credentials to authenticate the following nodes:
 
-- [Clockify](/integrations/builtin/app-nodes/n8n-nodes-base.clockify.md)
-- [Clockify Trigger](/integrations/builtin/trigger-nodes/n8n-nodes-base.clockifytrigger.md)
+- [Clockify](../app-nodes/n8n-nodes-base.clockify.md)
+- [Clockify Trigger](../trigger-nodes/n8n-nodes-base.clockifytrigger.md)
 
-## Prerequisites
+## Prerequisites <a href="#prerequisites" id="prerequisites"></a>
 
 Create a [Clockify](https://www.clockify.com/) account.
 
-## Supported authentication methods
+## Supported authentication methods <a href="#supported-authentication-methods" id="supported-authentication-methods"></a>
 
 - API key
 
-## Related resources
+## Related resources <a href="#related-resources" id="related-resources"></a>
 
-Refer to [Clockify's API documentation](https://docs.developer.clockify.me/){:target=_blank .external-link} for more information about the service.
+Refer to [Clockify's API documentation](https://docs.developer.clockify.me/) for more information about the service.
 
-## Using API key
+## Using API key <a href="#using-api-key" id="using-api-key"></a>
 
 To configure this credential, you'll need:
 
-- An **API Key**: Access your API key from your [Clockify Profile Settings](https://clockify.me/help/users/profile-settings){:target=_blank .external-link}.
+- An **API Key**: Access your API key from your [Clockify Profile Settings](https://clockify.me/help/users/profile-settings).
 

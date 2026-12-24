@@ -1,23 +1,39 @@
 ---
-#https://www.notion.so/n8n/Frontmatter-432c2b8dff1f43d4b1c8d20075510fe4
 title: Linear Trigger node documentation
-description: Learn how to use the Linear Trigger node in n8n. Follow technical documentation to integrate Linear Trigger node into your workflows.
-contentType: [integration, reference]
+description: >-
+  Learn how to use the Linear Trigger node in n8n. Follow technical
+  documentation to integrate Linear Trigger node into your workflows.
+contentType:
+  - integration
+  - reference
+nodeTitle: Linear Trigger node documentation
+originalFilePath: integrations/builtin/trigger-nodes/n8n-nodes-base.lineartrigger.md
+originalUrl: >-
+  https://docs.n8n.io/integrations/builtin/trigger-nodes/n8n-nodes-base.lineartrigger
+url: >-
+  https://docs.n8n.io/integrations/builtin/trigger-nodes/n8n-nodes-base.lineartrigger
+layout:
+  description:
+    visible: false
 ---
 
-# Linear Trigger node
+# Linear Trigger node <a href="#linear-trigger-node" id="linear-trigger-node"></a>
 
-[Linear](https://linear.app/){:target=_blank .external-link} is a SaaS issue tracking tool.
+[Linear](https://linear.app/) is a SaaS issue tracking tool.
 
-/// note | Credentials
-You can find authentication information for this node [here](/integrations/builtin/credentials/linear.md).
-///
+{% hint style="info" %}
+**Credentials**
 
-///  note  | Examples and templates
-For usage examples and templates to help you get started, refer to n8n's [Linear Trigger integrations](https://n8n.io/integrations/linear-trigger/){:target=_blank .external-link} page.
-///
+Refer to the [Linear credentials documentation](../credentials/linear.md) for authentication information for this node.
+{% endhint %}
 
-## Events
+{% hint style="info" %}
+**Examples and templates**
+
+For usage examples and templates to help you get started, refer to n8n's [Linear Trigger integrations](https://n8n.io/integrations/linear-trigger/) page.
+{% endhint %}
+
+## Events <a href="#events" id="events"></a>
 
 - Comment Reaction
 - Cycle

@@ -1,52 +1,82 @@
 ---
-#https://www.notion.so/n8n/Frontmatter-432c2b8dff1f43d4b1c8d20075510fe4
 title: OpenAI credentials
-description: Documentation for OpenAI credentials. Use these credentials to authenticate OpenAI in n8n, a workflow automation platform.
-contentType: [integration, reference]
+contentType:
+  - integration
+  - reference
 priority: critical
+nodeTitle: OpenAI credentials
+originalFilePath: integrations/builtin/credentials/openai.md
+originalUrl: https://docs.n8n.io/integrations/builtin/credentials/openai
+url: https://docs.n8n.io/integrations/builtin/credentials/openai
+description: >-
+  Documentation for OpenAI credentials. Use these credentials to authenticate
+  with OpenAI in n8n.
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
 # OpenAI credentials
 
+{% hint style="info" %}
+On n8n Cloud, you can skip setting up OpenAI credentials by selecting **Use Gateway credits** in the credential field of nodes that support it. Refer to [Gateway credits](https://app.gitbook.com/s/jm0ZYRpZIPWge2ZSiDYO/use-n8n-cloud/gateway-credits) for details.
+{% endhint %}
+
 You can use these credentials to authenticate the following nodes:
 
-- [OpenAI](/integrations/builtin/app-nodes/n8n-nodes-langchain.openai/index.md)
-- [Chat OpenAI](/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.lmchatopenai/index.md)
-- [Embeddings OpenAI](/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.embeddingsopenai.md)
-- [LM OpenAI](/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.lmchatopenai/index.md)
+* [OpenAI](../app-nodes/n8n-nodes-langchain.openai/README.md)
+* [Chat OpenAI](../cluster-nodes/sub-nodes/n8n-nodes-langchain.lmchatopenai/README.md)
+* [Embeddings OpenAI](../cluster-nodes/sub-nodes/n8n-nodes-langchain.embeddingsopenai.md)
+* [LM OpenAI](../cluster-nodes/sub-nodes/n8n-nodes-langchain.lmchatopenai/README.md)
+* [Custom Model Endpoint](../app-nodes/n8n-nodes-langchain.custommodelendpoint.md)
+* [Custom Endpoint Chat Model](../cluster-nodes/sub-nodes/n8n-nodes-langchain.lmchatcustomendpoint.md)
 
-## Prerequisites
+## Prerequisites <a href="#prerequisites" id="prerequisites"></a>
 
-Create an [OpenAI](https://platform.openai.com/signup/){:target=_blank .external-link} account.
+Create an [OpenAI](https://platform.openai.com/signup/) account.
 
-## Supported authentication methods
+## Supported authentication methods <a href="#supported-authentication-methods" id="supported-authentication-methods"></a>
 
-- API key
+* API key
 
-## Related resources
+## Related resources <a href="#related-resources" id="related-resources"></a>
 
-Refer to [OpenAI's API documentation](https://platform.openai.com/docs/introduction){:target=_blank .external-link} for more information about the service.
+Refer to [OpenAI's API documentation](https://platform.openai.com/docs/introduction) for more information about the service.
 
-## Using API key
+## Using API key <a href="#using-api-key" id="using-api-key"></a>
 
 To configure this credential, you'll need:
 
-- An **API Key**
-- An **Organization ID**: Required if you belong to multiple organizations; otherwise, leave this blank.
+* An **API Key**
+* An **Organization ID**: Required if you belong to multiple organizations; otherwise, leave this blank.
 
 To generate your API Key:
 
-1. Login to your OpenAI account or [create](https://platform.openai.com/signup/){:target=_blank .external-link} an account.
-2. Open your [API keys](https://platform.openai.com/api-keys){:target=_blank .external-link} page.
+1. Log in to your OpenAI account or [create](https://platform.openai.com/signup/) an account.
+2. Open your [API keys](https://platform.openai.com/api-keys) page.
 3. Select **Create new secret key** to create an API key, optionally naming the key.
 4. Copy your key and add it as the **API Key** in n8n.
 
-Refer to the [API Quickstart Account Setup documentation](https://platform.openai.com/docs/quickstart/account-setup){:target=_blank .external-link} for more information.
+Refer to the [Developer quickstart documentation](https://platform.openai.com/docs/quickstart) for more information.
 
 To find your Organization ID:
 
-1. Go to your [Organization Settings](https://platform.openai.com/account/organization){:target=_blank .external-link} page.
+1. Go to your [Organization Settings](https://platform.openai.com/account/organization) page.
 2. Copy your Organization ID and add it as the **Organization ID** in n8n.
 
-Refer to [Setting up your organization](https://platform.openai.com/docs/guides/production-best-practices/setting-up-your-organization){:target=_blank .external-link} for more information. Note that API requests made using an Organization ID will count toward the organization's subscription quota.
-
+Refer to [Setting up your organization](https://platform.openai.com/docs/guides/production-best-practices/setting-up-your-organization) for more information. Note that API requests made using an Organization ID will count toward the organization's subscription quota.

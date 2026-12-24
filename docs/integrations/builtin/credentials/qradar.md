@@ -1,30 +1,40 @@
 ---
-#https://www.notion.so/n8n/Frontmatter-432c2b8dff1f43d4b1c8d20075510fe4
 title: QRadar credentials
-description: Documentation for the QRadar credentials. Use these credentials to authenticate QRadar in n8n, a workflow automation platform.
-contentType: [integration, reference]
+description: >-
+  Documentation for the QRadar credentials. Use these credentials to
+  authenticate QRadar in n8n, a workflow automation platform.
+contentType:
+  - integration
+  - reference
+nodeTitle: QRadar credentials
+originalFilePath: integrations/builtin/credentials/qradar.md
+originalUrl: 'https://docs.n8n.io/integrations/builtin/credentials/qradar'
+url: 'https://docs.n8n.io/integrations/builtin/credentials/qradar'
+layout:
+  description:
+    visible: false
 ---
 
-# QRadar credentials
+# QRadar credentials <a href="#qradar-credentials" id="qradar-credentials"></a>
 
---8<-- "_snippets/integrations/builtin/credentials/cred-only-statement.md"
+{% include "https://app.gitbook.com/s/GixZThfitWP21x2gQFpD/~/reusable/7QbEnpnpOks3Rq0SiMFb/" %}
 
-## Prerequisites
+## Prerequisites <a href="#prerequisites" id="prerequisites"></a>
 
-Create a [Qradar](https://www.ibm.com/qradar){:target=_blank .external-link} account.
+Create a [Qradar](https://www.ibm.com/qradar) account.
 
-## Supported authentication methods
+## Supported authentication methods <a href="#supported-authentication-methods" id="supported-authentication-methods"></a>
 
 - API key
 
-## Related resources
+## Related resources <a href="#related-resources" id="related-resources"></a>
 
-Refer to [QRadar's documentation](https://ibmsecuritydocs.github.io/qradar_api_overview/){:target=_blank .external-link} for more information about the service.
+Refer to [QRadar's documentation](https://ibmsecuritydocs.github.io/qradar_api_overview/) for more information about the service.
 
-This is a credential-only node. Refer to [Custom API operations](/integrations/custom-operations.md) to learn more. View [example workflows and related content](https://n8n.io/integrations/qradar/){:target=_blank .external-link} on n8n's website.
+This is a credential-only node. Refer to [Custom API operations](../custom-api-actions-for-existing-nodes.md) to learn more. View [example workflows and related content](https://n8n.io/integrations/qradar/) on n8n's website.
 
-## Using API key
+## Using API key <a href="#using-api-key" id="using-api-key"></a>
 
 To configure this credential, you'll need:
 
-- An **API Key**: Also known as an authorized service token. Use the **Manage Authorized Services** window on the **Admin** tab to create an authentication token. Refer to [Creating an authentication token](https://www.ibm.com/docs/en/qradar-common?topic=forwarding-creating-authentication-token){:target=_blank .external-link} for more information.
+- An **API Key**: Also known as an authorized service token. Use the **Manage Authorized Services** window on the **Admin** tab to create an authentication token. Refer to [Creating an authentication token](https://www.ibm.com/docs/en/qradar-common?topic=forwarding-creating-authentication-token) for more information.

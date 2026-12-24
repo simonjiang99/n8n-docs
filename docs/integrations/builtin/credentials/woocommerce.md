@@ -1,32 +1,42 @@
 ---
-#https://www.notion.so/n8n/Frontmatter-432c2b8dff1f43d4b1c8d20075510fe4
 title: WooCommerce credentials
-description: Documentation for WooCommerce credentials. Use these credentials to authenticate WooCommerce in n8n, a workflow automation platform.
-contentType: [integration, reference]
+description: >-
+  Documentation for WooCommerce credentials. Use these credentials to
+  authenticate WooCommerce in n8n, a workflow automation platform.
+contentType:
+  - integration
+  - reference
 priority: medium
+nodeTitle: WooCommerce credentials
+originalFilePath: integrations/builtin/credentials/woocommerce.md
+originalUrl: 'https://docs.n8n.io/integrations/builtin/credentials/woocommerce'
+url: 'https://docs.n8n.io/integrations/builtin/credentials/woocommerce'
+layout:
+  description:
+    visible: false
 ---
 
-# WooCommerce credentials
+# WooCommerce credentials <a href="#woocommerce-credentials" id="woocommerce-credentials"></a>
 
 You can use these credentials to authenticate the following nodes:
 
-- [WooCommerce](/integrations/builtin/app-nodes/n8n-nodes-base.woocommerce.md)
-- [WooCommerce Trigger](/integrations/builtin/trigger-nodes/n8n-nodes-base.woocommercetrigger.md)
+- [WooCommerce](../app-nodes/n8n-nodes-base.woocommerce.md)
+- [WooCommerce Trigger](../trigger-nodes/n8n-nodes-base.woocommercetrigger.md)
 
-## Prerequisites
+## Prerequisites <a href="#prerequisites" id="prerequisites"></a>
 
-- Install the [WooCommerce](https://woocommerce.com/){:target=_blank .external-link} plugin on your WordPress website.
+- Install the [WooCommerce](https://woocommerce.com/) plugin on your WordPress website.
 - In WordPress, go to **Settings > Permalinks** and set your WordPress permalinks to use something other than **Plain**.
 
-## Supported authentication methods
+## Supported authentication methods <a href="#supported-authentication-methods" id="supported-authentication-methods"></a>
 
 - API key
 
-## Related resources
+## Related resources <a href="#related-resources" id="related-resources"></a>
 
-Refer to [WooCommerce's REST API documentation](https://developer.woocommerce.com/docs/getting-started-with-the-woocommerce-rest-api/){:target=_blank .external-link} for more information about the service.
+Refer to [WooCommerce's REST API documentation](https://developer.woocommerce.com/docs/getting-started-with-the-woocommerce-rest-api/) for more information about the service.
 
-## Using API key
+## Using API key <a href="#using-api-key" id="using-api-key"></a>
 
 To configure this credential, you'll need:
 
@@ -42,9 +52,9 @@ To generate an API key and set up your credential:
 4. Enter your WordPress site URL as the **WooCommerce URL**.
 5. By default, n8n passes your credential details in the Authorization header. If you need to pass them as query string parameters instead, turn on **Include Credentials in Query**.
 
-Refer to [Generate Keys](https://developer.woocommerce.com/docs/getting-started-with-the-woocommerce-rest-api/#3-generate-keys){:target=_blank .external-link} for more information.
+Refer to [Generate Keys](https://developer.woocommerce.com/docs/getting-started-with-the-woocommerce-rest-api/#3-generate-keys) for more information.
 
-## Resolve "Consumer key is missing" error
+## Resolve "Consumer key is missing" error <a href="#resolve-consumer-key-is-missing-error" id="resolve-consumer-key-is-missing-error"></a>
 
 When you try to connect your credentials, you may receive an error like this: `Consumer key is missing`.
 

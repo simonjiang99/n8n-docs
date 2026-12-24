@@ -1,29 +1,39 @@
 ---
-#https://www.notion.so/n8n/Frontmatter-432c2b8dff1f43d4b1c8d20075510fe4
 title: QuestDB credentials
-description: Documentation for QuestDB credentials. Use these credentials to authenticate QuestDB in n8n, a workflow automation platform.
-contentType: [integration, reference]
+description: >-
+  Documentation for QuestDB credentials. Use these credentials to authenticate
+  QuestDB in n8n, a workflow automation platform.
+contentType:
+  - integration
+  - reference
+nodeTitle: QuestDB credentials
+originalFilePath: integrations/builtin/credentials/questdb.md
+originalUrl: 'https://docs.n8n.io/integrations/builtin/credentials/questdb'
+url: 'https://docs.n8n.io/integrations/builtin/credentials/questdb'
+layout:
+  description:
+    visible: false
 ---
 
-# QuestDB credentials
+# QuestDB credentials <a href="#questdb-credentials" id="questdb-credentials"></a>
 
 You can use these credentials to authenticate the following nodes:
 
-- [QuestDB](/integrations/builtin/app-nodes/n8n-nodes-base.questdb.md)
+- [QuestDB](../app-nodes/n8n-nodes-base.questdb.md)
 
-## Prerequisites
+## Prerequisites <a href="#prerequisites" id="prerequisites"></a>
 
-Create a user account on an instance of [QuestDB](https://questdb.io/){:target=_blank .external-link}.
+Create a user account on an instance of [QuestDB](https://questdb.io/).
 
-## Supported authentication methods
+## Supported authentication methods <a href="#supported-authentication-methods" id="supported-authentication-methods"></a>
 
 - Database connection
 
-## Related resources
+## Related resources <a href="#related-resources" id="related-resources"></a>
 
-Refer to [QuestDB's documentation](https://questdb.io/docs){:target=_blank .external-link} for more information about the service.
+Refer to [QuestDB's documentation](https://questdb.io/docs) for more information about the service.
 
-## Using database connection
+## Using database connection <a href="#using-database-connection" id="using-database-connection"></a>
 
 To configure this credential, you'll need:
 
@@ -31,10 +41,14 @@ To configure this credential, you'll need:
 - The **Database**: Enter the database name, for example `qdb`.
 - A **User**: Enter the username for the user account as configured in `pg.user` or `pg.readonly.user` property in `server.conf`. Default value is `admin`.
 - A **Password**: Enter the password for the user account as configured in `pg.password` or `pg.readonly.password` property in `server.conf`. Default value is `quest`.
-- **SSL**: Select whether the connection should use SSL, which sets the `sslmode` parameter. Options include:
-    - **Allow**
-    - **Disable**
-    - **Require**
+- **SSL**: Select whether the connection should use SSL. Options include:
+    - **Allow**: Connect over SSL.
+    - **Disable**: Connect without SSL.
+    - **Require**: Connect over SSL.
+- A **CA Certificate**: Optional. Enter the PEM-encoded certificate authority that signed the server's certificate. Use this when your QuestDB presents a certificate that a public certificate authority didn't sign. This replaces the certificate authorities that n8n trusts by default rather than adding to them, so include every authority in the server's chain. This field appears when **SSL** is **Allow** or **Require**.
+- **Ignore SSL Issues (Insecure)**: Optional. If turned on, n8n keeps the connection encrypted but doesn't check the server's certificate. You can't use this together with a **CA Certificate**, because skipping the check would ignore the certificate authority you supplied. This field appears when **SSL** is **Allow** or **Require**.
 - The **Port**: Enter the port number to use for the connection. Default is `8812`.
 
-Refer to [List of supported connection properties](https://questdb.io/docs/reference/api/postgres/#list-of-supported-connection-properties){:target=_blank .external-link} for more information.
+The **CA Certificate** and **Ignore SSL Issues (Insecure)** fields are available from n8n 2.50.0 and n8n 3.4.0.
+
+QuestDB supports SSL on its PostgreSQL endpoint in QuestDB Enterprise and QuestDB Cloud only. Refer to [TLS](https://questdb.io/docs/operations/tls/) and the [List of supported connection properties](https://questdb.io/docs/reference/api/postgres/#list-of-supported-connection-properties) for more information.

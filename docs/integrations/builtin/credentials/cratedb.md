@@ -1,29 +1,39 @@
 ---
-#https://www.notion.so/n8n/Frontmatter-432c2b8dff1f43d4b1c8d20075510fe4
 title: CrateDB credentials
-description: Documentation for CrateDB credentials. Use these credentials to authenticate CrateDB in n8n, a workflow automation platform.
-contentType: [integration, reference]
+description: >-
+  Documentation for CrateDB credentials. Use these credentials to authenticate
+  CrateDB in n8n, a workflow automation platform.
+contentType:
+  - integration
+  - reference
+nodeTitle: CrateDB credentials
+originalFilePath: integrations/builtin/credentials/cratedb.md
+originalUrl: 'https://docs.n8n.io/integrations/builtin/credentials/cratedb'
+url: 'https://docs.n8n.io/integrations/builtin/credentials/cratedb'
+layout:
+  description:
+    visible: false
 ---
 
-# CrateDB credentials
+# CrateDB credentials <a href="#cratedb-credentials" id="cratedb-credentials"></a>
 
 You can use these credentials to authenticate the following nodes:
 
-- [CrateDB](/integrations/builtin/app-nodes/n8n-nodes-base.cratedb.md)
+- [CrateDB](../app-nodes/n8n-nodes-base.cratedb.md)
 
-## Prerequisites
+## Prerequisites <a href="#prerequisites" id="prerequisites"></a>
 
 An available instance of CrateDB. 
 
-## Supported authentication methods
+## Supported authentication methods <a href="#supported-authentication-methods" id="supported-authentication-methods"></a>
 
 - account connection
 
-## Related resources
+## Related resources <a href="#related-resources" id="related-resources"></a>
 
-Refer to [CrateDB's documentation](https://cratedb.com/docs/crate/reference/en/latest/){:target=_blank .external-link} for more information about the service.
+Refer to [CrateDB's documentation](https://cratedb.com/docs/crate/reference/en/latest/) for more information about the service.
 
-## Using account connection
+## Using account connection <a href="#using-account-connection" id="using-account-connection"></a>
 
 To configure this credential, you'll need:
 
@@ -31,11 +41,11 @@ To configure this credential, you'll need:
 - Your **Database** name
 - A **User** name
 - A user **Password**
-- To set the **SSL** parameter. Refer to the [CrateDB Secured Communications (SSL/TLS) documentation](https://cratedb.com/docs/crate/reference/en/5.7/admin/ssl.html#admin-ssl){:target=_blank .external-link} for more information. The options n8n supports are:
+- To set the **SSL** parameter. Refer to the [CrateDB Secured Communications (SSL/TLS) documentation](https://cratedb.com/docs/crate/reference/en/5.7/admin/ssl.html#admin-ssl) for more information. The options n8n supports are:
     - Allow 
     - Disable
     - Require
 - A **Port** number
 
-Refer to the [Connect to a CrateDB cluster documentation](https://cratedb.com/docs/crate/clients-tools/en/latest/connect/){:target=_blank .external-link} for detailed instructions on these fields and their default values.
+Refer to the [Connect to a CrateDB cluster documentation](https://cratedb.com/docs/crate/clients-tools/en/latest/connect/) for detailed instructions on these fields and their default values.
 
